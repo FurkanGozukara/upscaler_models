@@ -1,3 +1,58 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# AI Upscaler Models by Phhofm: 4x Photo and Anime Upscaling
+
+**A collection of more than 100 trained image upscaling models for photos, anime and compressed web images, with example pictures and downloads, ready for chaiNNer.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Phhofm/models](https://github.com/Phhofm/models)
+
+Phhofm tried over 600 upscaling models and then trained new ones. This repository lists them with their purpose, download links and example results. They cover clean photos, noisy web images, faces and anime, and most of them enlarge a picture 4 times.
+
+SECourses points to this collection in its SwarmUI master tutorial as a source of upscalers. If you want engines for whole videos and large batches, see SECourses Upscaler Pro below.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.youtube.com/vi/B9vpgY5p-3o/maxresdefault.jpg" width="100%" alt="The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes"></a><br><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><b>The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes</b></a><br><a href="https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Best Local AI Image Upscaler: SeedVR2, SUPIR, Upscayl Tested](https://furkangozukara.com/guides/best-ai-image-upscaler-local/): Two photos and two screenshots on one RTX 5090: SeedVR2 kept photos closest, UltraSharpV2 every letter, Upscayl is the easy app. Free steps, times, VRAM.
+- [Best Local Video Upscaler in 2026: A Topaz Video AI Alternative for Your PC](https://furkangozukara.com/guides/best-local-video-upscaler-topaz-alternative/): Looking for a Topaz Video AI alternative? See the best local video upscaler options for PC, which to pick for video or images, VRAM needs and installers.
+- [Image and Video Upscaling and Restoration](https://furkangozukara.com/topics/upscaling/): SECourses Upscaler Pro (SeedVR2, FlashVSR+), SUPIR, AuraSR, CodeFormer, ResShift and video frame interpolation, with installers, comparisons and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SwarmUI Master Tutorial: Stable Diffusion 3.5 Large & FLUX Models](https://www.patreon.com/posts/106135985)**: SwarmUI master tutorial for Stable Diffusion 3.5 Large, FLUX Dev, SD 1.5, SDXL and SD3 on your PC and in the cloud, led by a 70-chapter main Windows video. ([guide](https://furkangozukara.com/apps/swarmui-master-tutorial-stable-diffusion-3-5-large-flux-models/))
+- **[SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://www.patreon.com/posts/150202809)**: SECourses Upscaler Pro turns low-resolution videos and images into sharp 1080p, 2K and 4K results with nine AI engines in one standalone app. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/))
+- **[AuraSR GigaGAN 4x Upscaler App With Seams Fix & Batch Processing](https://www.patreon.com/posts/121441873)**: AuraSR GigaGAN always upscales images 4x with the same VRAM for any input size; it is fast and VRAM friendly, so it works on weaker PCs. ([guide](https://furkangozukara.com/apps/aurasr-gigagan-4x-upscaler-app-with-seams-fix-batch-processing/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Models
 
 This is a repo for me to publish my self trained single image super resolution (sisr) models.
